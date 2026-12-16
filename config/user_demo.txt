@@ -1,42 +1,34 @@
 📺香港 TVB,#genre#
-TVB 翡翠台
-TVB 明珠台
-TVB无线新闻
-TVB 无线财经
-TVBPlus
+翡翠台
+明珠台
+TVB PLUS
 TVB星河
-TVB娱乐新闻台
-TVB生活台
-TVB星河台
-华丽翡翠台
-J2
+TVB千禧经典
+TVB无线新闻
 
 📡香港其他,#genre#
-凤凰卫视
-凤凰卫视中文
-凤凰卫视香港
-香港卫视
-香港开电视
-香港国际财经台
+ViuTV
+ViuTV Six
 HOY TV
-HOY资讯台
-香港新闻台
-RTHK TV 31
-RTHK TV 32
-香港C+
-香港面包台
-香港新闻
+HOY 國際財經台
+HOY 77
+港台電視 31
+港台電視 32
+凤凰中文
+凤凰资讯
+凤凰香港
+Now NEWS 新聞台
+耀才财经
+亚洲新闻
 
 🇲🇴澳门,#genre#
-澳门卫视
 澳视澳门
 澳门资讯
-澳门体育
 澳门综艺
-澳门高清
 
-📡卫星频道,#genre#
-星空卫视
-TVBS
-TVBS 新闻台
-TVBS欢乐台
+📡港台新闻,#genre#
+中天新闻
+TVBS亚洲
+TVBS娱乐新闻台
+台视新闻
+民视新闻
