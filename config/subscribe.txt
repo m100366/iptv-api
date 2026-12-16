@@ -1,12 +1,14 @@
-# 这是订阅源列表，每行一个订阅地址
-# 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
-# This is a list of subscription sources, with one subscription address per line
-# Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
+# 港澳公开订阅源，每行一个地址；程序自动读取频道接口并测速筛选
+# 仅收录公开、无需登录授权的源
 
+# 港澳台为主，定期测速更新的聚合订阅
+https://joker-cold.github.io/HK-IPTV/COLD_OK.m3u8
 
+# 香港/港台频道聚合（每日更新，含 TVB/凤凰/星空等）
+https://raw.githubusercontent.com/xJEYDAin/iptv-scraper/master/output/hk_merged.m3u
 
-
+# Free-TV 公开香港频道（RTHK、HOY、TVB News 等，数量少但官方公开）
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hong_kong.m3u8
 
 [WHITELIST]
-# 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
-# This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
+# 白名单内订阅源的接口不测速、优先排在结果最前（当前留空）
